@@ -3,9 +3,7 @@
 #include <cctype>
 #include <cmath>
 
-
-
-// 1. 按需求定义状态枚举（包含所有10个状态）
+// 1. 按需求定义状态枚举
 enum Status {
     START,    // 初始态
     SIGN,     // 数值符号态（+/-后，等待数字/小数点）
@@ -22,8 +20,7 @@ enum Status {
     FAILED    // 解析失败态
 };
 
-
-// 3. 核心状态机函数：解析输入字符串，返回最终状态
+// 2. 核心状态机函数：解析输入字符串，返回最终状态
 long double parseFloatingNumber(const std::string& input, bool& success) {
     Status current = START; // 初始状态设为START
 
